@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sarah Cabintoy | Portfolio Dashboard</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-icon">◆</span>
+      <span>StudentPortfolio</span>
+    </div>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+
+    <nav class="sidebar-menu" id="sidebarMenu">
+      <a href="#home" class="nav-link active">⌂ Home</a>
+      <a href="#about" class="nav-link">♡ About Me</a>
+      <a href="#education" class="nav-link">▣ Educational Background</a>
+      <a href="#skills" class="nav-link">↗ Skills</a>
+      <a href="#projects" class="nav-link">▤ Projects</a>
+      <a href="#certificates" class="nav-link">✦ Certificates and Achievements</a>
+      <a href="#gallery" class="nav-link">▧ Gallery</a>
+      <a href="#resume" class="nav-link">☷ Resume / Curriculum Vitae</a>
+      <a href="#contact" class="nav-link">✉ Contact Me</a>
+      <a href="#footer" class="nav-link">ⓘ Footer</a>
+    </nav>
+  </aside>
+
+  <main class="dashboard">
+    <header class="topbar">
+      <p><span>Dashboard</span> / Profile</p>
+
+      <div class="top-profile">
+        <div class="mini-avatar">
+          <!-- Replace later with your own file: images/profile.jpg -->
+          <img src="1.jpg" alt="Sarah profile photo" class="local-image">
+          <span>SC</span>
+        </div>
+        <div>
+          <h4>Sarah Cabintoy</h4>
+          <p>BSIT - 1st Year</p>
+        </div>
+      </div>
+    </header>
+
+    <section class="section hero-card fade-in" id="home">
+      <div class="profile-photo">
+        <!-- Put your 2x2 photo here later: images/profile.jpg -->
+        <img src="1.jpg" alt="Sarah Cabintoy professional photo" class="local-image">
+        <div class="photo-placeholder">Insert Professional Photo</div>
+      </div>
+
+      <div class="profile-main">
+        <h1>Sarah Cabintoy</h1>
+        <p class="course">BS in Information Technology</p>
+        <p class="welcome-text">
+          Welcome to my personal portfolio website! This site showcases my educational background,
+          skills, projects, achievements, and experiences as a student. Thank you for taking the time
+          to learn more about me and my journey toward achieving my career goals.
+        </p>
+        <blockquote>
+          "Success is not about being the best; it is about becoming better than you were yesterday."
+        </blockquote>
+      </div>
+
+      <div class="profile-info">
+        <div><span>Email</span><strong>cabintoysarah@gmail.com</strong></div>
+        <div><span>Mobile</span><strong>09669022409</strong></div>
+        <div><span>Program</span><strong>BS Information Technology</strong></div>
+        <div><span>Year Level</span><strong>1st Year</strong></div>
+        <div><span>School</span><strong>De La Salle John Bosco College</strong></div>
+        <div><span>Status</span><strong class="status">Active</strong></div>
+      </div>
+    </section>
+
+    <section class="stats-grid">
+      <article class="stat-card blue fade-in">
+        <div class="stat-icon">▣</div>
+        <div><h2>BSIT</h2><p>Program</p></div>
+      </article>
+      <article class="stat-card green fade-in">
+        <div class="stat-icon">✓</div>
+        <div><h2>1st</h2><p>Year Level</p></div>
+      </article>
+      <article class="stat-card purple fade-in">
+        <div class="stat-icon">✦</div>
+        <div><h2>12+</h2><p>Skills</p></div>
+      </article>
+      <article class="stat-card orange fade-in">
+        <div class="stat-icon">▤</div>
+        <div><h2>1</h2><p>Project</p></div>
+      </article>
+    </section>
+
+    <section class="content-grid">
+      <article class="dashboard-card fade-in" id="about">
+        <div class="card-header"><h2>About Me</h2></div>
+        <div class="info-table">
+          <div><span>Full Name</span><strong>Sarah Cabintoy</strong></div>
+          <div><span>Age</span><strong>18</strong></div>
+          <div><span>Address</span><strong>Jumpers Drive, John Bosco District, Mangagoy, Bislig City, Surigao del Sur</strong></div>
+          <div><span>Course</span><strong>Bachelor of Science in Information Technology</strong></div>
+          <div><span>Year Level</span><strong>First Year</strong></div>
+        </div>
+
+        <h3>Short Biography</h3>
+        <p>
+          I am Sarah Cabintoy, an 18-year-old first-year Bachelor of Science in Information
+          Technology student at De La Salle John Bosco College. I am passionate about learning new
+          technologies and continuously improving my skills in web development and programming.
+        </p>
+
+        <h3>Career Goals</h3>
+        <p>
+          My career goal is to build a successful career in the Information Technology industry by
+          continuously learning new technologies, improving my programming skills, and becoming a
+          dependable IT professional.
+        </p>
+      </article>
+
+      <article class="dashboard-card fade-in activity-card">
+        <div class="card-header"><h2>Recent Activities</h2></div>
+        <div class="activity"><span class="activity-icon green">✓</span><div><h4>Created Portfolio Dashboard</h4><p>July 2026 • Web Development</p></div></div>
+        <div class="activity"><span class="activity-icon blue">▣</span><div><h4>Started DLSJBC Student Portal</h4><p>In Progress • Project</p></div></div>
+        <div class="activity"><span class="activity-icon purple">✦</span><div><h4>Dean's Lister</h4><p>Academic Award</p></div></div>
+      </article>
+    </section>
+
+    <section class="dashboard-card fade-in" id="education">
+      <div class="card-header"><h2>Educational Background</h2></div>
+      <div class="timeline">
+        <div class="timeline-item"><span></span><div><h3>Elementary School</h3><p>Mangagoy Hilltop Elementary School</p></div></div>
+        <div class="timeline-item"><span></span><div><h3>High School</h3><p>Andres Soriano Colleges of Bislig</p></div></div>
+        <div class="timeline-item"><span></span><div><h3>Senior High School</h3><p>Andres Soriano Colleges of Bislig</p></div></div>
+        <div class="timeline-item"><span></span><div><h3>College</h3><p>De La Salle John Bosco College</p></div></div>
+      </div>
+    </section>
+
+    <section class="dashboard-card fade-in" id="skills">
+      <div class="card-header"><h2>Skills</h2></div>
+      <div class="skill-grid">
+        <div class="skill-box">
+          <h3>Technical Skills</h3>
+          <div class="tags">
+            <span>Microsoft Word</span><span>Microsoft PowerPoint</span><span>Microsoft Excel</span>
+            <span>Internet Research</span><span>File Management</span><span>Email Communication</span>
+            <span>Basic Troubleshooting</span><span>Data Entry</span>
+          </div>
+        </div>
+        <div class="skill-box">
+          <h3>Programming Languages</h3>
+          <div class="progress-item"><div><span>HTML</span><b>85%</b></div><div class="bar"><span style="width:85%"></span></div></div>
+          <div class="progress-item"><div><span>CSS</span><b>80%</b></div><div class="bar"><span style="width:80%"></span></div></div>
+          <div class="progress-item"><div><span>JavaScript</span><b>65%</b></div><div class="bar"><span style="width:65%"></span></div></div>
+        </div>
+        <div class="skill-box">
+          <h3>Software Applications</h3>
+          <div class="software-list"><span>Visual Studio Code</span><span>GitHub</span><span>Microsoft Office</span><span>Canva</span><span>Google Workspace</span></div>
+        </div>
+        <div class="skill-box">
+          <h3>Soft Skills</h3>
+          <div class="tags">
+            <span>Communication Skills</span><span>Teamwork and Collaboration</span><span>Time Management</span>
+            <span>Problem-Solving</span><span>Adaptability</span><span>Leadership</span><span>Creativity</span><span>Critical Thinking</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dashboard-card fade-in" id="projects">
+      <div class="card-header"><h2>Projects</h2><span class="status yellow">In Progress</span></div>
+      <div class="project-layout">
+        <div>
+          <h3>DLSJBC Student Portal</h3>
+          <p>
+            A web-based student portal developed for De La Salle John Bosco College. The project aims
+            to provide students with easy access to announcements, academic information, and other
+            student services through a user-friendly interface.
+          </p>
+          <h4>Technologies Used</h4>
+          <div class="tags"><span>Visual Studio Code</span></div>
+        </div>
+        <div class="project-image image-box">
+          <!-- Replace later with your project screenshot file: images/project1.png -->
+          <img src="2.jpg" alt="Project screenshot" class="local-image">
+          <div class="image-placeholder">Project Screenshot Here</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dashboard-card fade-in" id="certificates">
+      <div class="card-header"><h2>Certificates and Achievements</h2></div>
+      <div class="achievement-grid">
+        <div class="achievement-box"><h3>Trainings Attended</h3><ul><li>Basic Web Development Training</li><li>Digital Literacy Training Program</li><li>Introduction to Data Analytics Workshop</li></ul></div>
+        <div class="achievement-box"><h3>Certificates Earned</h3><ul><li>Certificate of Participation - Basic Web Development Training</li><li>Certificate of Completion - Digital Literacy Program</li><li>Certificate of Attendance - Technology and Innovation Workshop</li></ul></div>
+        <div class="achievement-box"><h3>Academic Awards</h3><ul><li>Dean's Lister</li></ul></div>
+      </div>
+    </section>
+
+    <section class="dashboard-card fade-in" id="gallery">
+      <div class="card-header">
+        <h2>Gallery</h2></div>
+      <div
+       class="gallery-grid" id="galleryGrid"></div>
+    </section>
+
+    <section class="dashboard-card fade-in" id="resume">
+      <div class="card-header"><h2>Resume / Curriculum Vitae</h2></div>
+      <!-- Replace by attaching your real PDF file with this exact name: resume.pdf -->
+      <a href="RESUME (2).pdf" download class="download-btn">Download Resume</a>
+    </section>
+
+    <section class="dashboard-card fade-in" id="contact">
+      <div class="card-header"><h2>Contact Me</h2></div>
+      <div class="contact-layout">
+        <div class="contact-list">
+          <div><span>Email Address</span><a href="mailto:cabintoysarah@gmail.com">cabintoysarah@gmail.com</a></div>
+          <div><span>Mobile Number</span><strong>09669022409</strong></div>
+          <div><span>Facebook</span><a href="https://www.facebook.com/tkfksrh" target="_blank">facebook.com/tkfksrh</a></div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <input type="text" id="name" placeholder="Name">
+          <input type="email" id="email" placeholder="Email">
+          <input type="text" id="subject" placeholder="Subject">
+          <textarea id="message" rows="5" placeholder="Message"></textarea>
+          <button type="submit">Send Message</button>
+          <p id="formStatus"></p>
+        </form>
+      </div>
+    </section>
+
+    <footer class="footer" id="footer">
+      <p>© 2026 Sarah Cabintoy. All Rights Reserved.</p>
+      <div><a href="https://www.facebook.com/tkfksrh" target="_blank">Facebook</a><a href="#" target="_blank">GitHub</a></div>
+      <p>Last Updated: July 2026</p>
+    </footer>
+  </main>
+
+  <div class="lightbox" id="lightbox">
+    <button id="lightboxClose" aria-label="Close image preview">×</button>
+    <img src="" alt="Gallery preview" id="lightboxImage">
+  </div>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+  <button class="floating-theme" id="themeToggle" aria-label="Switch dark or light mode">☾</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
